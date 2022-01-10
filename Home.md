@@ -5,7 +5,7 @@ Below is for the documentation needed for WP and sticky.io
 
 
 # Product Name Change in Checkout
-### In order to change a product name on the Checkout page you do the following:
+ In order to change a product name on the Checkout page you do the following:
 (Im using the following DR site as an example. This can be used for all of them the same way)
 
 Navigate to tacticalindependence.com/wp-admin
