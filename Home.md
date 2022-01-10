@@ -51,3 +51,8 @@ The following video will show you how to change the Order Summary language for t
 This will only change the text for NEW PAGES. For every old offer page, the text body will need to be changed manually. The following video demonstrates the manual change.
 
 ## [Video to change the Static Language manually for an individual page](https://drive.google.com/file/d/1nq4LTAMiidbS4XBikxTBLtMfgkC7Peqr/view)
+
+## [Video to change the button text in the 'Complete Order' button for future offers](https://www.loom.com/share/2dadda67d76a49f5b86da3ab8d456f36)
+This will only change the text for NEW PAGES. For every old offer page, the text inside the button will need to be changed manually. The following video demonstrates the manual change.
+
+## [Video to change the text, button color, and hover button color manually for an individual offer](https://www.loom.com/share/8aaa42bf9f7d43009977f7ae4c9c210e)
