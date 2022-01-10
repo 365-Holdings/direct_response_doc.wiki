@@ -32,7 +32,7 @@ I added a couple exclamation marks to make sure it changed.
 
 
 # Product Name Change in Offer Pages
-### In order to change a product name on the Offer page you do the following:
+In order to change a product name on the Offer page you do the following:
 (Im using the following DR site as an example. This can be used for all of them the same way)
 
 Navigate to tacticalindependence.com/wp-admin
